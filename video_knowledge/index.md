@@ -2,6 +2,8 @@
 
 來源：2025-03-01～2026-12-13 部分匯出；UTC 日期。658部列出、194直播排除、342部非直播超過180秒、122部短片待分類。此次26部已取得字幕，25部保留，1部略過；9無字幕、2下載失敗。剩餘影片未分析，不代表無知識。
 
+2026-12-14 手動字幕補充：新增11部有效字幕，原有6筆「無字幕」改為已初步分析，另新增5筆影片紀錄。累計36部有效影片、1部略過、3筆仍無字幕、2筆下載失敗（僅本索引已記錄狀態，非全頻道統計）。發布時間皆經 YouTube API video_info 核對（UTC）。原始格式9份SRT、2份SBV；為保全原文，SBV 以原副檔名存入 raw_srt，和逐片筆記一對一，不另造重複SRT。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
@@ -13,28 +15,33 @@
 | 2026-10-03 | CG9EQBQVAi4 | 無字幕 | [影片](https://www.youtube.com/watch?v=CG9EQBQVAi4) |
 | 2026-10-04 | xyoVY_p30O4 | 已初步分析 | [知識](2026-10-04_xyoVY_p30O4.md) |
 | 2026-10-09 | 6gfrpV3IM10 | 已初步分析 | [知識](2026-10-09_6gfrpV3IM10.md) |
+| 2026-10-10 | lS0HjxUz9rQ | 已初步分析（手動字幕 SRT） | [知識](2026-10-10_lS0HjxUz9rQ.md) |
 | 2026-10-13 | 5hrd5qTYsPY | 已初步分析 | [知識](2026-10-13_5hrd5qTYsPY.md) |
-| 2026-10-17 | 16WuFf0DdJU | 無字幕 | [影片](https://www.youtube.com/watch?v=16WuFf0DdJU) |
+| 2026-10-15 | C4q2a-VNwfg | 已初步分析（手動字幕 SRT） | [知識](2026-10-15_C4q2a-VNwfg.md) |
+| 2026-10-17 | 16WuFf0DdJU | 已初步分析（手動字幕 SRT） | [知識](2026-10-17_16WuFf0DdJU.md) |
+| 2026-10-18 | F2KIpT0wZaQ | 已初步分析（手動字幕 SRT） | [知識](2026-10-18_F2KIpT0wZaQ.md) |
+| 2026-10-20 | dIMJf_vEQxA | 已初步分析（手動字幕 SRT） | [知識](2026-10-20_dIMJf_vEQxA.md) |
 | 2026-10-22 | _PJisnTE7-Y | 已初步分析 | [知識](2026-10-22__PJisnTE7-Y.md) |
 | 2026-10-24 | M0sfa7n1FBk | 已初步分析 | [知識](2026-10-24_M0sfa7n1FBk.md) |
 | 2026-10-26 | zYtwUkwpcKs | 已初步分析 | [知識](2026-10-26_zYtwUkwpcKs.md) |
-| 2026-10-27 | TcfHXhsJaBk | 無字幕 | [影片](https://www.youtube.com/watch?v=TcfHXhsJaBk) |
+| 2026-10-27 | TcfHXhsJaBk | 已初步分析（手動字幕 SRT） | [知識](2026-10-27_TcfHXhsJaBk.md) |
 | 2026-10-29 | 9yrXp7LYi3c | 已初步分析 | [知識](2026-10-29_9yrXp7LYi3c.md) |
 | 2026-10-31 | VcL06a9QlpE | 已初步分析 | [知識](2026-10-31_VcL06a9QlpE.md) |
 | 2026-11-03 | g2aivcnP7tA | 已初步分析 | [知識](2026-11-03_g2aivcnP7tA.md) |
 | 2026-11-05 | kj1sZpLZ96s | 已初步分析 | [知識](2026-11-05_kj1sZpLZ96s.md) |
-| 2026-11-08 | wKRVS1C3OqM | 無字幕 | [影片](https://www.youtube.com/watch?v=wKRVS1C3OqM) |
+| 2026-11-08 | wKRVS1C3OqM | 已初步分析（手動字幕 SRT） | [知識](2026-11-08_wKRVS1C3OqM.md) |
 | 2026-11-10 | XZ6T9MG226Y | 已初步分析 | [知識](2026-11-10_XZ6T9MG226Y.md) |
 | 2026-11-12 | nT7pYqyff6k | 已初步分析 | [知識](2026-11-12_nT7pYqyff6k.md) |
-| 2026-11-14 | 5t0RVONvtxY | 無字幕 | [影片](https://www.youtube.com/watch?v=5t0RVONvtxY) |
+| 2026-11-14 | 5t0RVONvtxY | 已初步分析（手動字幕 SBV） | [知識](2026-11-14_5t0RVONvtxY.md) |
 | 2026-11-16 | qWa4wcgP-gg | 已初步分析 | [知識](2026-11-16_qWa4wcgP-gg.md) |
 | 2026-11-18 | 76I1ow6KnkA | 已初步分析 | [知識](2026-11-18_76I1ow6KnkA.md) |
 | 2026-11-20 | vM5yW2I0iQU | 已初步分析 | [知識](2026-11-20_vM5yW2I0iQU.md) |
 | 2026-11-22 | BjFHmfUYoWU | 無字幕 | [影片](https://www.youtube.com/watch?v=BjFHmfUYoWU) |
-| 2026-11-24 | CLGuyStd338 | 無字幕 | [影片](https://www.youtube.com/watch?v=CLGuyStd338) |
+| 2026-11-24 | CLGuyStd338 | 已初步分析（手動字幕 SRT） | [知識](2026-11-24_CLGuyStd338.md) |
 | 2026-11-26 | xbczgiHmsKM | 無字幕 | [影片](https://www.youtube.com/watch?v=xbczgiHmsKM) |
+| 2026-11-29 | rZda2bD_WjI | 已初步分析（手動字幕 SRT） | [知識](2026-11-29_rZda2bD_WjI.md) |
 | 2026-11-30 | yefwAf_nAq0 | 已初步分析 | [知識](2026-11-30_yefwAf_nAq0.md) |
-| 2026-12-01 | wUn0NHMNx-c | 無字幕 | [影片](https://www.youtube.com/watch?v=wUn0NHMNx-c) |
+| 2026-12-01 | wUn0NHMNx-c | 已初步分析（手動字幕 SBV） | [知識](2026-12-01_wUn0NHMNx-c.md) |
 | 2026-12-05 | yeB1pcmGsio | 已初步分析 | [知識](2026-12-05_yeB1pcmGsio.md) |
 | 2026-12-08 | 2nF0WNNV7go | 已初步分析 | [知識](2026-12-08_2nF0WNNV7go.md) |
 | 2026-12-09 | X8rhUSa6N0E | 已初步分析 | [知識](2026-12-09_X8rhUSa6N0E.md) |

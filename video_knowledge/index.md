@@ -87,12 +87,12 @@
 
 ## 待核實影片發布資料
 
-下列已讀字幕但尚未正式匯入，待 API 配額恢復後核實日期及完整標題。主題非原始標題。
+下列已讀字幕但尚未正式匯入。2026-12-14 使用者依影片 ID 順序提供完整原始標題；發布 UTC 日期仍待核實，不以標題中的月份推定發布日期。
 
-| 日期 | 影片 ID | 主題 | 原始字幕 SHA-256 |
+| 日期 | 影片 ID | 完整原始標題（使用者提供） | 原始字幕 SHA-256 |
 |---|---|---|---|
-| 待核 | [gIZtcoo6Y70](https://www.youtube.com/watch?v=gIZtcoo6Y70) | 雷納德的化學手榴彈與河童饅頭人 | `b199d1f00268d3db146dce599044f3fd0df07a8f38e0f32529eb528e438b4a72` |
-| 待核 | [lgJwThs65M0](https://www.youtube.com/watch?v=lgJwThs65M0) | 技能範圍判定機制 | `5d7961397ee282f0e6d998b5ea38b661a8f5d0097c0588b4e51ef07403966321` |
-| 待核 | [4rVbHTvLHlk](https://www.youtube.com/watch?v=4rVbHTvLHlk) | 衝浪划槳與恩琴 | `f8f81407539a6e122b40fcbdebc1ef8f140760490e73dbb7ac43ff1286ef5e2b` |
-| 待核 | [4eRZcbGD6yI](https://www.youtube.com/watch?v=4eRZcbGD6yI) | 騎士莎莉系列 | `059c42fd276fbd74857a6f59704dc39d2dc5395a164b51b34ba2986ecab55a86` |
-| 待核 | [EzbVqM14q7c](https://www.youtube.com/watch?v=EzbVqM14q7c) | 7月份傳奇防守分佈 | `009e5139892c1b4a76380bc2658311a97bc4cc4899fa6dfaa44b4a2b9f9f7b1f` |
+| 待核 | [gIZtcoo6Y70](https://www.youtube.com/watch?v=gIZtcoo6Y70) | Line Rangers-觀眾投稿EP.610 \|\| 手榴彈河童－連擊機率重出江湖！ \|\| | `b199d1f00268d3db146dce599044f3fd0df07a8f38e0f32529eb528e438b4a72` |
+| 待核 | [lgJwThs65M0](https://www.youtube.com/watch?v=lgJwThs65M0) | Line Rangers 數據分析EP.120 \|\| 技能範圍判定－打後排的原理是什麼？ \|\| | `5d7961397ee282f0e6d998b5ea38b661a8f5d0097c0588b4e51ef07403966321` |
+| 待核 | [4rVbHTvLHlk](https://www.youtube.com/watch?v=4rVbHTvLHlk) | Line Rangers-觀眾投稿EP.612 \|\| 划槳恩琴－有價無市的減產必！ \|\| | `f8f81407539a6e122b40fcbdebc1ef8f140760490e73dbb7ac43ff1286ef5e2b` |
+| 待核 | [4eRZcbGD6yI](https://www.youtube.com/watch?v=4eRZcbGD6yI) | Line Rangers隨手拍EP.142 \|\| 騎士莎莉－對空迎擊復刻登場！ \|\| | `059c42fd276fbd74857a6f59704dc39d2dc5395a164b51b34ba2986ecab55a86` |
+| 待核 | [EzbVqM14q7c](https://www.youtube.com/watch?v=EzbVqM14q7c) | Line Rangers 數據分析EP.123 \|\| 2026-7月傳奇PvP角色使用率！ \|\| | `009e5139892c1b4a76380bc2658311a97bc4cc4899fa6dfaa44b4a2b9f9f7b1f` |

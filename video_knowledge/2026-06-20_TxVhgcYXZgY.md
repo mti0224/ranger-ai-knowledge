@@ -19,3 +19,9 @@
 ## 校對來源與限制
 
 現行名稱及角色數值核對：[official.json 固定 blob](https://api.github.com/repos/mti0224/rangerbook/git/blobs/f6ebfd650abf2c8873f09194a624d6526a5e7a09)（blob SHA，請以 GitHub blob API 查詢）；[現行角色資料](https://github.com/mti0224/rangerbook/blob/main/res/v2/rangers.json) blob `c858a3a410e11b903cb396191b004429a85623fc`。僅文中明確標示核對之欄位已查，其他數值、歷史版本與畫面尚未核實。
+
+## 原始資料／反編譯校對
+
+2026-12-14 原始 `ability.json` 查核：`ab_tlt_1610` 的 `TLT_ATTACK_COUNT`、`buffFactor=3`，子能力 `ab_tlt_1610_a` 的 `activeProbability=0.3`、`buffFactorType=HEAL`、`buffFactor=0.5`。支持每3次普攻30%機率回復50%體力；攻擊間隔及獨立性未核。
+
+證據及限制：[原生機制查核](../mechanics_verification.md)。

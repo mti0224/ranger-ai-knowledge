@@ -73,16 +73,16 @@ cee3f8 fcmp s8, s0
 ## 技抗、血紗、才能與控場
 
 - 技抗上限原始參數0.97；0xCF81F0–0xCF8444 有相減、比較、非負限制與 1-R 的運算；第二階段已確認 UnitData 欄位映射及一般分支相減順序，見下節。
-- 血紗：MAX_ABSORB_SHIELD_LIMIT=10，支持最大HP1000%護盾上限；MAX_ABSORB_SHIELD_PROB=2.0（完整口徑未核）。回血與溢出執行鏈未追完。
+- 血紗：【第三階段原生查核】`absorbShieldProp` 的讀入上限為2.0（200%回血係數，非發動機率），成功觸發以 UnitData 最大HP×係數轉整數，先補缺少HP，再將溢出量加至血紗護盾（上限10倍UnitData最大HP）。傷害類型1～3可進入此回血函式，呼叫端另有前置條件；所有類型與特殊傷害映射未核，不把UnitData最大HP直接等同所有戰鬥倍體後HP。
 - 官方原始 `lang_unit.json` 的 `ab235_perforate_desc`（zh-Hant）確認普攻防護盾貫穿適用防護罩、體力增益（技能及才能）、完全保護罩、血紗；魔王、守護者、特殊敵人除外。這是官方文字證據，非原生流程。
-- 魯路修：`ability.json` ab_tlt_1632 TLT_TIME_REPEAT、buffFactor=8；ab_tlt_1632_a activeProbability=0.9、buffFactorType=SKILL_IGNORE、subBuffFactor=5。每8秒90%機率持續5秒；可否攔截各類控場、解增益、降數值待核。
-- 巨蟹座莎莉：hsk1630_sally_b DEBUFF／ATKSPD、factor≈0.1、subFactor=12；降攻速90%數值確認，普攻間隔是否十倍待核。
+- 魯路修：`ability.json` ab_tlt_1632 TLT_TIME_REPEAT、buffFactor=8；ab_tlt_1632_a activeProbability=0.9、buffFactorType=SKILL_IGNORE、subBuffFactor=5。每8秒90%機率持續5秒；【第三階段原生查核】SKILL_IGNORE 為 TESkillIgnore 類型30；一般敵方技能命中門檻先判定 cleanSkillAvoidProb（必中）和 fixedSkillAvoidProb（固定無效），只有必中成功時直接通過、只有固定無效成功時直接拒絕；兩者同時或皆未觸發才繼續至 SKILL_IGNORE 查詢，非零則拒絕。因此才能無效可能被單獨觸發的必中繞過，與固定無效不是同一機制。不同技能效果是否皆通過該門檻、特殊分支及才能觸發生命週期仍待核。
+- 巨蟹座莎莉：hsk1630_sally_b DEBUFF／ATKSPD、factor≈0.1、subFactor=12；【第三階段原生查核】attackDelay/30為基礎秒數；ATKSPD的效果值f經1/f轉為間隔係數，各已生效同類效果的係數相乘。普通計時路徑為 T=max(Tmin,T0×max(0.1,1/(1/E+B)))，E為間隔乘積及另一加項之和、B為其餘兩組攻速修正和；零分母與特殊模式另有分支，Tmin為attack_ready及attack影格數之和/30。因此莎莉0.1係數在無其他修正且效果已生效時確實使基礎間隔乘10；實際出手仍受狀態、動畫下限及技能等影響。
 - 日比野卡夫卡：hsk1617_ka_a FEAR、subFactor=4、buffFactor=50；4秒確認，逃跑速度、碰撞、控場優先順序待核。
 - 杉下京太郎：ab_tlt_1610 TLT_ATTACK_COUNT、buffFactor=3；ab_tlt_1610_a activeProbability=0.3、HEAL、buffFactor=0.5。攻擊間隔、獨立性及實際回復流程待核。
 
 ## 仍未確認
 
-技能重置候選遍歷順序／唯一性、同次朱雀降技抗狀態寫入與讀取、屬性詞條完整公式、前後排與碰撞矩形、技能貫穿各修正來源分類及特殊分支、血紗回血流程、SKILL_IGNORE 的效果範圍、攻速與間隔、恐懼移動、Spec+各條件及歷史版本。未進行實機測試，未逐份驗證所有歷史裝備與影片。
+技能重置候選遍歷順序／唯一性、朱雀降技抗特殊同步處理分支與實機複核（普通分支已定位延後套用）、屬性詞條完整公式、前後排與碰撞矩形、技能貫穿各修正來源分類及特殊分支、血紗傷害類型映射及戰鬥HP修正、SKILL_IGNORE 的效果範圍、攻速各加項來源與特殊模式、恐懼移動、Spec+各條件及歷史版本。未進行實機測試，未逐份驗證所有歷史裝備與影片。
 
 
 ## 第二階段：原生執行鏈（2026-12-14）
@@ -109,4 +109,39 @@ cee3f8 fcmp s8, s0
 
 - 0xD38FA4–0xD3909C 依子技能字串分割順序建立陣列；0xCF2B3C 由 UnitData 子技能映射取得陣列並呼叫迴圈；0xCEA168–0xCEA318 遍歷陣列，0xCEA314 逐項呼叫效果分派 0xCF2F18（存在特定其他技能ID例外）。
 - 0xCF3204–0xCF3210 每項效果分派呼叫 0xCF8444 傷害計算鏈；DMG enum1（0xCF3970）最終在 0xCF52B0–0xCF52C0 呼叫目標傷害虛擬函式。支持每子技能依序處理及傷害重算，而非單憑資料排列推測。
-- hsk1634_su 的 _b 降技抗在 _c 傷害之前列出。若 DEBUFF 已同步寫入相應抗性狀態，後續傷害可讀到新狀態；目前未完成寫入／讀取的完整閉環，不能宣告同次傷害必定享受降抗。未進行實機動態測試。
+- hsk1634_su 的 _b 降技抗在 _c 傷害之前列出。第二階段當時未完成寫入／讀取閉環；第三階段已發現普通 DEBUFF 經更新迴圈延後生效，修正先前同次可能受益的推論（見下節）。未進行實機動態測試。
+
+
+## 第三階段：血紗、攻速、技能無效及朱雀降技抗（2026-12-14）
+
+沿用首節原始檔與版本，重新核對 SHA-256。以下為 ARM64 靜態分析，未實機測試。各欄位與地址依該版本而定。
+
+### 血紗（absorbShieldProp）
+
+【第三階段原生查核】`absorbShieldProp` 的讀入上限為2.0（200%回血係數，非發動機率），成功觸發以 UnitData 最大HP×係數轉整數，先補缺少HP，再將溢出量加至血紗護盾（上限10倍UnitData最大HP）。傷害類型1～3可進入此回血函式，呼叫端另有前置條件；所有類型與特殊傷害映射未核，不把UnitData最大HP直接等同所有戰鬥倍體後HP。
+
+- 0xD53AD0–0xD53B50 解析 absorbShieldProp、限制上限、呼叫 UnitData setter；getter 0xB16918（+0x6C8）。0xCEC8F4 處理回血：0xCEC938–0xCEC944 限定傷害類型1至3及有效條件，0xCEC950讀血紗係數、0xCEC96C讀 UnitData 最大HP，0xCEC984讀當前HP，0xCEC998算缺少量，0xCEC9A0–0xCEC9A4計算回血量及轉整數，0xCEC9A8比較溢出，0xCEC9C0先補血，0xCEC9CC呼叫護盾增加函式0xCEF964。原生格式字串 hp +%lld(absshd +%lld) 及 hp +%lld(absshd +0)。
+- 0xCEF9F4–0xCEFA0C 計算容量，0xCEFA40附近檢查累積護盾上限。兩個 game_factor 原始參數 MAX_ABSORB_SHIELD_PROB=2.0、MAX_ABSORB_SHIELD_LIMIT=10。上限是屬性解析及護盾累積路徑，尚未證明所有其他暫時性加成也在解析上限內。完整傷害觸發呼叫鏈與各類型仍待查。
+
+### 攻速（ATKSPD）
+
+【第三階段原生查核】attackDelay/30為基礎秒數；ATKSPD的效果值f經1/f轉為間隔係數，各已生效同類效果的係數相乘。普通計時路徑為 T=max(Tmin,T0×max(0.1,1/(1/E+B)))，E為間隔乘積及另一加項之和、B為其餘兩組攻速修正和；零分母與特殊模式另有分支，Tmin為attack_ready及attack影格數之和/30。因此莎莉0.1係數在無其他修正且效果已生效時確實使基礎間隔乘10；實際出手仍受狀態、動畫下限及技能等影響。
+
+- attackDelay 解析0xD4C09C–0xD4C0EC，UnitData getter 0xB158FC、offset0x154；0xCD05CC–0xCD05EC除30後寫UnitNode+0x2D8。0xCE1038及0xD020EC呼叫攻擊間隔函式0xCE3608。ATKSPD enum5（0xD3A1F0、0xD3A374）。
+- 0xCFD8C0–0xCFD914 讀效果係數並計算1/f；0xCFEDF8 寫入攻速係數字典，0xCFF998–0xCFF9D4 從1開始相乘並寫入+0x32C。因此單一0.1效果轉為10倍基礎間隔係數；多個有效不同項可乘算，但同名效果覆蓋及上限條件另查。
+- 0xCE3620–0xCE3644 在特定旗標時先將T0乘1.8。0xCE3680 E=+0x32C與虛擬+0x488(type5)之和；0xCE367C、0xCE3698取得B兩項；0xCE36BC–0xCE36E8 計算倒數與下限0.1（零分母回退常數99999）。0xCE3718–0xCE3738 特定分支另加兩個修正到倒數。0xCE3740–0xCE376C乘基礎間隔並限制動畫時間下限；0xD00A40–0xD00AD4讀取attack_ready與attack影格數、合計除30。此為普攻計時閾值，不等於所有實際出手時間。
+
+### SKILL_IGNORE 與必中優先序
+
+【第三階段原生查核】SKILL_IGNORE 為 TESkillIgnore 類型30；一般敵方技能命中門檻先判定 cleanSkillAvoidProb（必中）和 fixedSkillAvoidProb（固定無效），只有必中成功時直接通過、只有固定無效成功時直接拒絕；兩者同時或皆未觸發才繼續至 SKILL_IGNORE 查詢，非零則拒絕。因此才能無效可能被單獨觸發的必中繞過，與固定無效不是同一機制。不同技能效果是否皆通過該門檻、特殊分支及才能觸發生命週期仍待核。
+
+- TESkillIgnore RTTI、vtable 0x1D33F68；類型設定0xD1D1E4、解析0xD25E68–0xD25E78。0xCF2B90 的兩個呼叫處0xCF2460及0xCF2A08在返回1時跳過後續效果處理。
+- cleanSkillAvoidProb 解析0xD53A60–0xD53AB0（getter vtable+0x8E0）；fixedSkillAvoidProb 解析0xD53BF4–0xD53C90（getter+0x910）。0xCF2C60–0xCF2CCC分別抽樣；0xCF2CD8單獨必中返回0，0xCF2D10單獨固定無效跳到返回1；兩者相等時繼續。0xCF2D80–0xCF2D8C查目標能力容器的類型30，非零直接返回1。0xD20D84轉交查詢0xD1861C。此為共用門檻的相對順序，前置與後續特殊條件省略。
+
+### 樞木朱雀：同一次降技抗的延後套用
+
+【第三階段原生查核】普通 DEBUFF 的效果物件先寫入目標+0x320的清單，初始化已套用旗標+0x44=0；角色更新迴圈（0xCE10DC→0xCE26AC→0xCE2C4C）才呼叫0xCFD448，SKILL_RESIST類型10的DEBUFF在0xCFDBE4取負值、0xCFF918寫入+0x538抗性修正快取，並標記已套用。傷害讀取該快取而非直接讀取待處理清單。普通同次子技能順序執行路徑中，新增降抗尚未進入快取，因此支持同一次傷害不享有新降抗，而既有降抗仍可生效。未做實機驗證，特殊同步處理分支及其他修正來源未完全排除。
+
+- 0xCF4714→0xCF7BF4；0xCF7D50、0xCF7D60取效果量與時間，0xCF7DE4建立效果物件，0xCF7E0C→0xCF7860。0xD2B670初始化旗標+0x44=0；0xD2B9DC/0xD2B9E4為讀寫旗標。0xCF78BC–0xCF78D4取DEBUFF字典（vtable+0x8D0→0xC957E4→UnitNode+0x320），0xCF7AB4／0xCF7B04只寫物件字典，沒有直接更新+0x538。
+- 0xCE10DC→0xCE26AC為角色狀態更新呼叫；0xCE2B5C取得同一DEBUFF字典，0xCE2BD0讀旗標，未套用時0xCE2C4C呼叫0xCFD448。其跳表0x748DF4的type10分派0xCFDBA4，0xCFDBE4對DEBUFF係數取負（0.6→-0.6）；0xCFEBB0取技抗字典（vtable+0xC38→0xC96050→+0x4B8），0xCFF8B0寫入，0xCFF900–0xCFF918合計並寫+0x538；0xCFFB34–0xCFFB3C把已套用旗標設1。0xCF8308的技能傷害計算才讀+0x538。
+- 這是一般新DEBUFF與狀態更新的路徑，並非每個子技能立即變更計算值。前一輪已生效的降抗可以參與傷害。仍須排除同次效果的其他額外同步路徑、特殊攻擊模式；暫不標為全部模式實機證實。

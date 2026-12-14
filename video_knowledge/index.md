@@ -85,14 +85,14 @@
 
 使用者提供38份原始裝備分析 PPTX（含1份測試版型），逐份文字整理見[裝備簡報索引](../equipment_knowledge/index.md)。原先「無字幕」或略過的影片不能因此判定無知識；裝備分析影片應優先讀取原始視覺來源。因本批 PPTX 尚未配對影片 ID，既有影片狀態暫不逐筆改寫；待確認 ID 後連結至對應簡報，不重複分析。圖像資訊待補齊。
 
-## 待核實影片發布資料
+## 待正式匯入的影片
 
-下列已讀字幕但尚未正式匯入。2026-12-14 使用者依影片 ID 順序提供完整原始標題；發布 UTC 日期仍待核實，不以標題中的月份推定發布日期。
+下列已讀字幕但尚未正式匯入。2026-12-14 使用者依影片 ID 順序提供完整原始標題及發布日期，以下照錄；日期的 UTC 口徑尚未經 API 獨立確認。仍須取得原始字幕、核對雜湊並建立逐片知識及整合知識，才算正式匯入。
 
-| 日期 | 影片 ID | 完整原始標題（使用者提供） | 原始字幕 SHA-256 |
+| 發布日期（使用者提供） | 影片 ID | 完整原始標題（使用者提供） | 原始字幕 SHA-256 |
 |---|---|---|---|
-| 待核 | [gIZtcoo6Y70](https://www.youtube.com/watch?v=gIZtcoo6Y70) | Line Rangers-觀眾投稿EP.610 \|\| 手榴彈河童－連擊機率重出江湖！ \|\| | `b199d1f00268d3db146dce599044f3fd0df07a8f38e0f32529eb528e438b4a72` |
-| 待核 | [lgJwThs65M0](https://www.youtube.com/watch?v=lgJwThs65M0) | Line Rangers 數據分析EP.120 \|\| 技能範圍判定－打後排的原理是什麼？ \|\| | `5d7961397ee282f0e6d998b5ea38b661a8f5d0097c0588b4e51ef07403966321` |
-| 待核 | [4rVbHTvLHlk](https://www.youtube.com/watch?v=4rVbHTvLHlk) | Line Rangers-觀眾投稿EP.612 \|\| 划槳恩琴－有價無市的減產必！ \|\| | `f8f81407539a6e122b40fcbdebc1ef8f140760490e73dbb7ac43ff1286ef5e2b` |
-| 待核 | [4eRZcbGD6yI](https://www.youtube.com/watch?v=4eRZcbGD6yI) | Line Rangers隨手拍EP.142 \|\| 騎士莎莉－對空迎擊復刻登場！ \|\| | `059c42fd276fbd74857a6f59704dc39d2dc5395a164b51b34ba2986ecab55a86` |
-| 待核 | [EzbVqM14q7c](https://www.youtube.com/watch?v=EzbVqM14q7c) | Line Rangers 數據分析EP.123 \|\| 2026-7月傳奇PvP角色使用率！ \|\| | `009e5139892c1b4a76380bc2658311a97bc4cc4899fa6dfaa44b4a2b9f9f7b1f` |
+| 2026-07-06 | [gIZtcoo6Y70](https://www.youtube.com/watch?v=gIZtcoo6Y70) | Line Rangers-觀眾投稿EP.610 \|\| 手榴彈河童－連擊機率重出江湖！ \|\| | `b199d1f00268d3db146dce599044f3fd0df07a8f38e0f32529eb528e438b4a72` |
+| 2026-07-12 | [lgJwThs65M0](https://www.youtube.com/watch?v=lgJwThs65M0) | Line Rangers 數據分析EP.120 \|\| 技能範圍判定－打後排的原理是什麼？ \|\| | `5d7961397ee282f0e6d998b5ea38b661a8f5d0097c0588b4e51ef07403966321` |
+| 2026-07-23 | [4rVbHTvLHlk](https://www.youtube.com/watch?v=4rVbHTvLHlk) | Line Rangers-觀眾投稿EP.612 \|\| 划槳恩琴－有價無市的減產必！ \|\| | `f8f81407539a6e122b40fcbdebc1ef8f140760490e73dbb7ac43ff1286ef5e2b` |
+| 2026-07-28 | [4eRZcbGD6yI](https://www.youtube.com/watch?v=4eRZcbGD6yI) | Line Rangers隨手拍EP.142 \|\| 騎士莎莉－對空迎擊復刻登場！ \|\| | `059c42fd276fbd74857a6f59704dc39d2dc5395a164b51b34ba2986ecab55a86` |
+| 2026-07-29 | [EzbVqM14q7c](https://www.youtube.com/watch?v=EzbVqM14q7c) | Line Rangers 數據分析EP.123 \|\| 2026-7月傳奇PvP角色使用率！ \|\| | `009e5139892c1b4a76380bc2658311a97bc4cc4899fa6dfaa44b4a2b9f9f7b1f` |

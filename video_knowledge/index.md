@@ -8,11 +8,19 @@
 
 2026-12-14 第三批手動字幕：9部有效影片（2026-08-08至2026-08-27）；重複上傳經 SHA-256 比對為同一份，Git blob SHA 與原始檔完全一致，均有逐片知識。累計56部有效、1部略過、2部無字幕、2部下載失敗。影片標題及 UTC 日期經 YouTube API 核對。
 
+2026-12-14 第四批手動字幕：11份皆含有效知識；6份已核發布日期及提交（累計62部有效影片），5份因 YouTube API 配額限制待確認完整標題及 UTC 日期，尚未保存至正式字幕目錄。原文 SHA-256 與 Git blob SHA 逐片記錄。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
 | 2025-03-02 | WAtnQxPBO3M | 已初步分析 | [知識](2025-03-02_WAtnQxPBO3M.md) |
 | 2026-03-21 | eghvLbRCIJ4 | 已初步分析 | [知識](2026-03-21_eghvLbRCIJ4.md) |
+| 2026-07-01 | 0WI0c7zXx5E | 已初步分析（手動字幕 SRT） | [知識](2026-07-01_0WI0c7zXx5E.md) |
+| 2026-07-05 | z7iL59FQwvs | 已初步分析（手動字幕 SRT） | [知識](2026-07-05_z7iL59FQwvs.md) |
+| 2026-07-08 | KVcsE3Aco5c | 已初步分析（手動字幕 SRT） | [知識](2026-07-08_KVcsE3Aco5c.md) |
+| 2026-07-10 | sM0SjIEcfe0 | 已初步分析（手動字幕 SRT） | [知識](2026-07-10_sM0SjIEcfe0.md) |
+| 2026-07-16 | CKClmqsyaKQ | 已初步分析（手動字幕 SRT） | [知識](2026-07-16_CKClmqsyaKQ.md) |
+| 2026-07-30 | 2lpS6ujH5rI | 已初步分析（手動字幕 SRT） | [知識](2026-07-30_2lpS6ujH5rI.md) |
 | 2026-07-31 | VracUMRe88U | 已初步分析（手動字幕 SRT） | [知識](2026-07-31_VracUMRe88U.md) |
 | 2026-08-01 | ZHkHQoTQ37A | 已初步分析（手動字幕 SRT） | [知識](2026-08-01_ZHkHQoTQ37A.md) |
 | 2026-08-08 | XTeeAs05NRw | 已初步分析（手動字幕 SRT） | [知識](2026-08-08_XTeeAs05NRw.md) |
@@ -76,3 +84,15 @@
 ## 無配音裝備分析補充（2026-12-14）
 
 使用者提供38份原始裝備分析 PPTX（含1份測試版型），逐份文字整理見[裝備簡報索引](../equipment_knowledge/index.md)。原先「無字幕」或略過的影片不能因此判定無知識；裝備分析影片應優先讀取原始視覺來源。因本批 PPTX 尚未配對影片 ID，既有影片狀態暫不逐筆改寫；待確認 ID 後連結至對應簡報，不重複分析。圖像資訊待補齊。
+
+## 待核實影片發布資料
+
+下列已讀字幕但尚未正式匯入，待 API 配額恢復後核實日期及完整標題。主題非原始標題。
+
+| 日期 | 影片 ID | 主題 | 原始字幕 SHA-256 |
+|---|---|---|---|
+| 待核 | [gIZtcoo6Y70](https://www.youtube.com/watch?v=gIZtcoo6Y70) | 雷納德的化學手榴彈與河童饅頭人 | `b199d1f00268d3db146dce599044f3fd0df07a8f38e0f32529eb528e438b4a72` |
+| 待核 | [lgJwThs65M0](https://www.youtube.com/watch?v=lgJwThs65M0) | 技能範圍判定機制 | `5d7961397ee282f0e6d998b5ea38b661a8f5d0097c0588b4e51ef07403966321` |
+| 待核 | [4rVbHTvLHlk](https://www.youtube.com/watch?v=4rVbHTvLHlk) | 衝浪划槳與恩琴 | `f8f81407539a6e122b40fcbdebc1ef8f140760490e73dbb7ac43ff1286ef5e2b` |
+| 待核 | [4eRZcbGD6yI](https://www.youtube.com/watch?v=4eRZcbGD6yI) | 騎士莎莉系列 | `059c42fd276fbd74857a6f59704dc39d2dc5395a164b51b34ba2986ecab55a86` |
+| 待核 | [EzbVqM14q7c](https://www.youtube.com/watch?v=EzbVqM14q7c) | 7月份傳奇防守分佈 | `009e5139892c1b4a76380bc2658311a97bc4cc4899fa6dfaa44b4a2b9f9f7b1f` |

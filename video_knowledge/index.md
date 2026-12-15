@@ -16,11 +16,28 @@
 
 2026-12-14 單部手動字幕補充：新增1部有效影片，發布時間經 YouTube API video_info 核對（UTC），原文 SHA-256 與 Git blob SHA 記於逐片筆記。累計80部有效、8部略過、12部無字幕、1部待確認、0筆下載失敗（僅索引範圍）。
 
+2026-12-15 手動字幕補充：17部有效影片（2026-05-01～2026-06-28），均為新ID，正式標題與UTC發布時間經 YouTube API 核對，原始字幕 SHA-256 與 Git blob SHA 逐片記錄並驗證原文。累計97部有效、8部略過、12部無字幕、1部待確認、0筆下載失敗（僅索引範圍）。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
 | 2025-03-02 | WAtnQxPBO3M | 已初步分析 | [知識](2025-03-02_WAtnQxPBO3M.md) |
 | 2026-03-21 | eghvLbRCIJ4 | 已初步分析 | [知識](2026-03-21_eghvLbRCIJ4.md) |
+| 2026-05-01 | dIFmiKNgFAA | 已初步分析（手動字幕 SRT） | [知識](2026-05-01_dIFmiKNgFAA.md) |
+| 2026-05-05 | 3SITxoFKoB4 | 已初步分析（手動字幕 SRT） | [知識](2026-05-05_3SITxoFKoB4.md) |
+| 2026-05-07 | Pkojnl5hszI | 已初步分析（手動字幕 SRT） | [知識](2026-05-07_Pkojnl5hszI.md) |
+| 2026-05-08 | Rw1nHmaE3UA | 已初步分析（手動字幕 SRT） | [知識](2026-05-08_Rw1nHmaE3UA.md) |
+| 2026-05-10 | oHxfqsDFGNc | 已初步分析（手動字幕 SRT） | [知識](2026-05-10_oHxfqsDFGNc.md) |
+| 2026-05-11 | 9_xfhc_ZI1o | 已初步分析（手動字幕 SRT） | [知識](2026-05-11_9_xfhc_ZI1o.md) |
+| 2026-05-12 | LqEGPB6_cus | 已初步分析（手動字幕 SRT） | [知識](2026-05-12_LqEGPB6_cus.md) |
+| 2026-05-14 | HoQb4n3v3hk | 已初步分析（手動字幕 SRT） | [知識](2026-05-14_HoQb4n3v3hk.md) |
+| 2026-05-15 | YhOtlJzOIik | 已初步分析（手動字幕 SRT） | [知識](2026-05-15_YhOtlJzOIik.md) |
+| 2026-05-17 | NDCGppyWReE | 已初步分析（手動字幕 SRT） | [知識](2026-05-17_NDCGppyWReE.md) |
+| 2026-05-18 | VVfp8P29thM | 已初步分析（手動字幕 SRT） | [知識](2026-05-18_VVfp8P29thM.md) |
+| 2026-05-21 | xoaXuqmfy38 | 已初步分析（手動字幕 SRT） | [知識](2026-05-21_xoaXuqmfy38.md) |
+| 2026-05-23 | 0_CZBevy_8s | 已初步分析（手動字幕 SRT） | [知識](2026-05-23_0_CZBevy_8s.md) |
+| 2026-05-25 | 8C-qPe1mxeI | 已初步分析（手動字幕 SRT） | [知識](2026-05-25_8C-qPe1mxeI.md) |
+| 2026-05-27 | 2U38kUi5J64 | 已初步分析（手動字幕 SRT） | [知識](2026-05-27_2U38kUi5J64.md) |
 | 2026-06-01 | QDJBkS16_pA | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-01_QDJBkS16_pA.md) |
 | 2026-06-04 | uo5Mdo80jf0 | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-04_uo5Mdo80jf0.md) |
 | 2026-06-05 | Vhpzp-mQpo8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-05_Vhpzp-mQpo8.md) |
@@ -32,6 +49,8 @@
 | 2026-06-20 | TxVhgcYXZgY | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-20_TxVhgcYXZgY.md) |
 | 2026-06-23 | 6ofIMKNSs8Q | 待確認：含個人聊天／暫不公開 | [影片](https://www.youtube.com/watch?v=6ofIMKNSs8Q) |
 | 2026-06-24 | lRMATSGGa9M | 略過：背景歌曲，無遊戲解說 | [影片](https://www.youtube.com/watch?v=lRMATSGGa9M) |
+| 2026-06-27 | tAJg5tGa_FY | 已初步分析（手動字幕 SRT） | [知識](2026-06-27_tAJg5tGa_FY.md) |
+| 2026-06-28 | XrJBBpFOuuA | 已初步分析（手動字幕 SRT） | [知識](2026-06-28_XrJBBpFOuuA.md) |
 | 2026-07-01 | 0WI0c7zXx5E | 已初步分析（手動字幕 SRT） | [知識](2026-07-01_0WI0c7zXx5E.md) |
 | 2026-07-05 | z7iL59FQwvs | 已初步分析（手動字幕 SRT） | [知識](2026-07-05_z7iL59FQwvs.md) |
 | 2026-07-06 | gIZtcoo6Y70 | 已初步分析（手動字幕 SRT；日期使用者提供） | [知識](2026-07-06_gIZtcoo6Y70.md) |

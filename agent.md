@@ -43,6 +43,12 @@
 - 若來源僅有簡稱且無法唯一辨識，查 RangerBook、影片上下文、日期、屬性、類型及技能；仍無法確認時標記「角色待辨識（原稱：…）」而非猜測。保留原始字幕及原始影片標題、直接引用、裝備正式名稱，不因本規則改寫來源。
 - 更新或新增文件前檢查每個獨立條目與表格是否可在脫離上下文時辨識角色，既有文件如遇歧義也應校正。
 
+## YouTube 影片資訊 API 與統計同步
+
+- 取得影片正式標題及 UTC 發布時間時，使用既有唯讀 Lambda `yt-status-iam-readonly`，AWS Region `ap-south-1`，InvocationType `RequestResponse`。Payload 格式經 2026-12-15 實際驗證：`{"report":"video_info","query":{"videoId":"RasZzXMst44"}}`。將 videoId 換成目標影片 ID；不要使用根層 action 或 video_id。
+- HTTP 200 不表示業務成功，須解析 Payload 並確認 `ok: true`、`data.rows` 對應影片 ID，再採用 title、publishedAt。若回傳 INVALID_REQUEST 或 INVALID_QUERY，先核對參數名稱、大小寫及巢狀結構；仍失敗才記錄實際錯誤，不猜測標題及日期。不改 Lambda 或 AWS 設定。
+- 每次更新索引時，逐列計算「已初步分析」有效影片數（排除略過、無字幕、待確認與重複內容），同步更新 game_knowledge.md 頁首的更新日、有效影片數及發布日期範圍。確認每筆有效 ID 已有對應逐片文件及整合來源，不可只改數字掩蓋缺漏。
+
 ## 問答規則
 優先讀整合知識再追溯逐片筆記與 SRT。詢問當前數值或環境需另查最新來源；不能確認時明示歷史日期。不同模式、配裝或加成不可直接混比。不得把影片觀察擴充為確定的通用公式。
 

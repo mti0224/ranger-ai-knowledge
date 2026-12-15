@@ -18,11 +18,37 @@
 
 2026-12-15 手動字幕補充：17部有效影片（2026-05-01～2026-06-28），均為新ID，正式標題與UTC發布時間經 YouTube API 核對，原始字幕 SHA-256 與 Git blob SHA 逐片記錄並驗證原文。累計97部有效、8部略過、12部無字幕、1部待確認、0筆下載失敗（僅索引範圍）。
 
+2026-12-15 API 續傳 ZIP：27筆（23份字幕、4無字幕）；19部有效、4部略過（2背景歌曲、1非遊戲、1不同ID同SHA-256），累計116部有效、12部略過、16部無字幕、1部待確認、0下載失敗。日期及標題取匯出manifest；原文 Git blob SHA 與使用者 ZIP 逐份比對。同字幕不同ID僅計一份知識，保留另一ID索引。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
 | 2025-03-02 | WAtnQxPBO3M | 已初步分析 | [知識](2025-03-02_WAtnQxPBO3M.md) |
+| 2026-03-04 | mCWvC93JvU0 | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-04_mCWvC93JvU0.md) |
+| 2026-03-05 | NF02h_9pjNo | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=NF02h_9pjNo) |
+| 2026-03-08 | WFZAQgS2sGo | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-08_WFZAQgS2sGo.md) |
+| 2026-03-10 | FWJ59j_QvEk | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-10_FWJ59j_QvEk.md) |
+| 2026-03-12 | AF3ZVMPIuHw | 略過：背景歌曲，無遊戲解說／視覺攻略未分析 | [影片](https://www.youtube.com/watch?v=AF3ZVMPIuHw) |
+| 2026-03-13 | U_XznfJP0Ak | 略過：背景歌曲，無遊戲解說／視覺攻略未分析 | [影片](https://www.youtube.com/watch?v=U_XznfJP0Ak) |
 | 2026-03-21 | eghvLbRCIJ4 | 已初步分析 | [知識](2026-03-21_eghvLbRCIJ4.md) |
+| 2026-03-22 | ccyheUQ6oRc | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-22_ccyheUQ6oRc.md) |
+| 2026-03-25 | 6EHwF_xovsA | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-25_6EHwF_xovsA.md) |
+| 2026-03-26 | NISJJn-u5qM | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=NISJJn-u5qM) |
+| 2026-03-28 | r66WBdJfgkM | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-28_r66WBdJfgkM.md) |
+| 2026-03-29 | GgV17SUfefw | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-29_GgV17SUfefw.md) |
+| 2026-03-31 | HevIi9buAsM | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-31_HevIi9buAsM.md) |
+| 2026-04-01 | -NprLCP2vYA | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-01_-NprLCP2vYA.md) |
+| 2026-04-04 | 34srvFTFihc | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-04_34srvFTFihc.md) |
+| 2026-04-10 | u7jFivf625c | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=u7jFivf625c) |
+| 2026-04-12 | 759yo_hPq9Y | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-12_759yo_hPq9Y.md) |
+| 2026-04-13 | cBjhBHPiiWU | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-13_cBjhBHPiiWU.md) |
+| 2026-04-15 | xsm-p7CbW0o | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-15_xsm-p7CbW0o.md) |
+| 2026-04-18 | C_kOTsV1gT8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-18_C_kOTsV1gT8.md) |
+| 2026-04-18 | YFG0crsZvu8 | 略過：字幕與 C_kOTsV1gT8 完全相同（SHA-256 f3ca0d22cfc498218fd0e4827098ee3a9df7a46e67f7f79ce8822c425272f6c5），不重複分析 | [影片](https://www.youtube.com/watch?v=YFG0crsZvu8)；[相同字幕知識](2026-04-18_C_kOTsV1gT8.md) |
+| 2026-04-20 | K0-VMN1PODg | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=K0-VMN1PODg) |
+| 2026-04-24 | Z6swhQHhWM8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-24_Z6swhQHhWM8.md) |
+| 2026-04-26 | q_2oNgcWK5w | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-26_q_2oNgcWK5w.md) |
+| 2026-04-29 | 8K3ovUSe7CI | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-29_8K3ovUSe7CI.md) |
 | 2026-05-01 | dIFmiKNgFAA | 已初步分析（手動字幕 SRT） | [知識](2026-05-01_dIFmiKNgFAA.md) |
 | 2026-05-05 | 3SITxoFKoB4 | 已初步分析（手動字幕 SRT） | [知識](2026-05-05_3SITxoFKoB4.md) |
 | 2026-05-07 | Pkojnl5hszI | 已初步分析（手動字幕 SRT） | [知識](2026-05-07_Pkojnl5hszI.md) |
@@ -30,6 +56,7 @@
 | 2026-05-10 | oHxfqsDFGNc | 已初步分析（手動字幕 SRT） | [知識](2026-05-10_oHxfqsDFGNc.md) |
 | 2026-05-11 | 9_xfhc_ZI1o | 已初步分析（手動字幕 SRT） | [知識](2026-05-11_9_xfhc_ZI1o.md) |
 | 2026-05-12 | LqEGPB6_cus | 已初步分析（手動字幕 SRT） | [知識](2026-05-12_LqEGPB6_cus.md) |
+| 2026-05-13 | NDfydD5UJsk | 略過：非 LINE Rangers 遊戲知識（工商詐騙記錄） | [影片](https://www.youtube.com/watch?v=NDfydD5UJsk) |
 | 2026-05-14 | HoQb4n3v3hk | 已初步分析（手動字幕 SRT） | [知識](2026-05-14_HoQb4n3v3hk.md) |
 | 2026-05-15 | YhOtlJzOIik | 已初步分析（手動字幕 SRT） | [知識](2026-05-15_YhOtlJzOIik.md) |
 | 2026-05-17 | NDCGppyWReE | 已初步分析（手動字幕 SRT） | [知識](2026-05-17_NDCGppyWReE.md) |
@@ -38,6 +65,8 @@
 | 2026-05-23 | 0_CZBevy_8s | 已初步分析（手動字幕 SRT） | [知識](2026-05-23_0_CZBevy_8s.md) |
 | 2026-05-25 | 8C-qPe1mxeI | 已初步分析（手動字幕 SRT） | [知識](2026-05-25_8C-qPe1mxeI.md) |
 | 2026-05-27 | 2U38kUi5J64 | 已初步分析（手動字幕 SRT） | [知識](2026-05-27_2U38kUi5J64.md) |
+| 2026-05-29 | rjxFolcoK8Q | 已初步分析（官方字幕 API 匯出） | [知識](2026-05-29_rjxFolcoK8Q.md) |
+| 2026-05-30 | s1efKmTFees | 已初步分析（官方字幕 API 匯出） | [知識](2026-05-30_s1efKmTFees.md) |
 | 2026-06-01 | QDJBkS16_pA | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-01_QDJBkS16_pA.md) |
 | 2026-06-04 | uo5Mdo80jf0 | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-04_uo5Mdo80jf0.md) |
 | 2026-06-05 | Vhpzp-mQpo8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-05_Vhpzp-mQpo8.md) |

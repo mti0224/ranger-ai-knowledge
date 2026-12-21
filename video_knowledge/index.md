@@ -22,10 +22,18 @@
 
 2026-12-15 單部手動字幕補充：新增 1 部有效影片（RasZzXMst44），UTC 發布時間由 YouTube video_info 核對，原始 Git blob SHA 與本地一致。累計117部有效、12部略過、16部無字幕、1部待確認、0下載失敗（索引範圍）。
 
+2026-12-21 API 續傳 ZIP（PARTIAL 4）：7份字幕均為新影片ID，6部新增有效知識（2026-02-15～2026-02-26），1部與既有 EP.605 解說內容實質相同（不同 ID 與雜湊，少兩句開頭招呼），記略過不重複保存。發布 UTC／完整標題取官方字幕匯出 manifest，未另呼叫 video_info；原文逐份計算 SHA-256／Git blob SHA。累計123部有效、13部略過、16部無字幕、1部待確認、0筆下載失敗（索引範圍，非全頻道完成）。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
 | 2025-03-02 | WAtnQxPBO3M | 已初步分析 | [知識](2025-03-02_WAtnQxPBO3M.md) |
+| 2026-02-15 | Sp9IftDCsd0 | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-15_Sp9IftDCsd0.md) |
+| 2026-02-17 | rsZ6q3HWcdc | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-17_rsZ6q3HWcdc.md) |
+| 2026-02-20 | tf7g_Qty2Gw | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-20_tf7g_Qty2Gw.md) |
+| 2026-02-22 | azrkLGFGIXg | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-22_azrkLGFGIXg.md) |
+| 2026-02-24 | AIL3PK8o4os | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-24_AIL3PK8o4os.md) |
+| 2026-02-26 | n1GmStVoFiQ | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-26_n1GmStVoFiQ.md) |
 | 2026-03-04 | mCWvC93JvU0 | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-04_mCWvC93JvU0.md) |
 | 2026-03-05 | NF02h_9pjNo | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=NF02h_9pjNo) |
 | 2026-03-08 | WFZAQgS2sGo | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-08_WFZAQgS2sGo.md) |
@@ -77,6 +85,7 @@
 | 2026-06-13 | 97Lay2Ytr4k | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-13_97Lay2Ytr4k.md) |
 | 2026-06-16 | fHi2foeEjLs | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-16_fHi2foeEjLs.md) |
 | 2026-06-17 | LShW1o91Fss | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-17_LShW1o91Fss.md) |
+| 2026-06-17 | X5zorpdD8GA | 略過：與 LShW1o91Fss 為不同ID、不同原文SHA-256但同一EP.605、完整解說內容實質重複（此份SHA-256 aa177580de9bcff7ad36e75f51d253672fa06a7e15d2149b35c6cbf296b52970），不重複保存或計入有效影片 | [影片](https://www.youtube.com/watch?v=X5zorpdD8GA)；[既有知識](2026-06-17_LShW1o91Fss.md) |
 | 2026-06-20 | TxVhgcYXZgY | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-20_TxVhgcYXZgY.md) |
 | 2026-06-23 | 6ofIMKNSs8Q | 待確認：含個人聊天／暫不公開 | [影片](https://www.youtube.com/watch?v=6ofIMKNSs8Q) |
 | 2026-06-24 | lRMATSGGa9M | 略過：背景歌曲，無遊戲解說 | [影片](https://www.youtube.com/watch?v=lRMATSGGa9M) |

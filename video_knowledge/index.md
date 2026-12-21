@@ -24,16 +24,34 @@
 
 2026-12-21 API 續傳 ZIP（PARTIAL 4）：7份字幕均為新影片ID，6部新增有效知識（2026-02-15～2026-02-26），1部與既有 EP.605 解說內容實質相同（不同 ID 與雜湊，少兩句開頭招呼），記略過不重複保存。發布 UTC／完整標題取官方字幕匯出 manifest，未另呼叫 video_info；原文逐份計算 SHA-256／Git blob SHA。累計123部有效、13部略過、16部無字幕、1部待確認、0筆下載失敗（索引範圍，非全頻道完成）。
 
+2026-12-21 API 續傳 ZIP（16部）：manifest 共20筆（16份字幕、4筆無字幕），14部新增有效知識、2部原字幕含個人資訊暫緩公開。20筆皆新影片ID，正式標題及UTC時間經 YouTube video_info 核對；14份原始字幕 SHA-256 與 Git blob SHA 各自比對，完全保留原文。累計137部有效、13部略過、20部無字幕、3部待確認、0筆下載失敗（索引範圍，非全頻道完成）。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
 | 2025-03-02 | WAtnQxPBO3M | 已初步分析 | [知識](2025-03-02_WAtnQxPBO3M.md) |
+| 2026-01-20 | 6Gwgx3ZVHMk | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-20_6Gwgx3ZVHMk.md) |
+| 2026-01-21 | Xt2e5xtAxx8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-21_Xt2e5xtAxx8.md) |
+| 2026-01-23 | PRBdhQuXUcg | 待確認（原字幕含個人資訊，暫緩公開） | [影片](https://www.youtube.com/watch?v=PRBdhQuXUcg) |
+| 2026-01-24 | wFjIEbjDoV0 | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=wFjIEbjDoV0) |
+| 2026-01-26 | nAfMexZtyuY | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-26_nAfMexZtyuY.md) |
+| 2026-01-28 | F5W6dDbN2zI | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-28_F5W6dDbN2zI.md) |
+| 2026-01-29 | 47KCCE67qSo | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=47KCCE67qSo) |
+| 2026-01-30 | RS7ML9RG71E | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-30_RS7ML9RG71E.md) |
+| 2026-01-31 | u62aQ1Fi-FU | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-31_u62aQ1Fi-FU.md) |
+| 2026-02-03 | ATEWx8Yc-3U | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-03_ATEWx8Yc-3U.md) |
+| 2026-02-05 | PN3YNDYXqIM | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-05_PN3YNDYXqIM.md) |
+| 2026-02-06 | TOUV8cEwJ_4 | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-06_TOUV8cEwJ_4.md) |
+| 2026-02-09 | mI8k_BLRe9w | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=mI8k_BLRe9w) |
+| 2026-02-13 | VxSLzF_pPqI | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-13_VxSLzF_pPqI.md) |
 | 2026-02-15 | Sp9IftDCsd0 | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-15_Sp9IftDCsd0.md) |
 | 2026-02-17 | rsZ6q3HWcdc | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-17_rsZ6q3HWcdc.md) |
+| 2026-02-18 | DgfgeoGyEpk | 待確認（原字幕含個人資訊，暫緩公開） | [影片](https://www.youtube.com/watch?v=DgfgeoGyEpk) |
 | 2026-02-20 | tf7g_Qty2Gw | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-20_tf7g_Qty2Gw.md) |
 | 2026-02-22 | azrkLGFGIXg | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-22_azrkLGFGIXg.md) |
 | 2026-02-24 | AIL3PK8o4os | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-24_AIL3PK8o4os.md) |
 | 2026-02-26 | n1GmStVoFiQ | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-26_n1GmStVoFiQ.md) |
+| 2026-02-28 | a4UCp0e07DM | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-28_a4UCp0e07DM.md) |
 | 2026-03-04 | mCWvC93JvU0 | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-04_mCWvC93JvU0.md) |
 | 2026-03-05 | NF02h_9pjNo | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=NF02h_9pjNo) |
 | 2026-03-08 | WFZAQgS2sGo | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-08_WFZAQgS2sGo.md) |
@@ -179,6 +197,10 @@
 | 2026-12-12 | weGdFAp7gW8 | 已初步分析 | [知識](2026-12-12_weGdFAp7gW8.md) |
 | 2026-12-14 | tL7AMYjrPbc | 已初步分析（手動字幕 SRT） | [知識](2026-12-14_tL7AMYjrPbc.md) |
 | 2026-12-15 | RasZzXMst44 | 已初步分析（手動字幕 SRT） | [知識](2026-12-15_RasZzXMst44.md) |
+| 2026-12-16 | AGZMVuwNChQ | 已初步分析（官方字幕 API 匯出） | [知識](2026-12-16_AGZMVuwNChQ.md) |
+| 2026-12-18 | sl0fJunYcyw | 已初步分析（官方字幕 API 匯出） | [知識](2026-12-18_sl0fJunYcyw.md) |
+| 2026-12-19 | VdbsXFSH97s | 已初步分析（官方字幕 API 匯出） | [知識](2026-12-19_VdbsXFSH97s.md) |
+| 2026-12-20 | pjO_gyW-FFc | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=pjO_gyW-FFc) |
 
 ## 無配音裝備分析補充（2026-12-14）
 

@@ -26,10 +26,23 @@
 
 2026-12-21 API 續傳 ZIP（16部）：manifest 共20筆（16份字幕、4筆無字幕），14部新增有效知識、2部原字幕含個人資訊暫緩公開。20筆皆新影片ID，正式標題及UTC時間經 YouTube video_info 核對；14份原始字幕 SHA-256 與 Git blob SHA 各自比對，完全保留原文。累計137部有效、13部略過、20部無字幕、3部待確認、0筆下載失敗（索引範圍，非全頻道完成）。
 
+2026-12-22 API 續傳：7份繁中原始字幕、3部無可用字幕、19部候選短片或直播狀態待確認（尚未下載）。已通讀7份字幕、建立初步筆記並保留原文；歷史數值及角色歧義未能取得同期資料時不採為客觀結論。累計144部有效影片；仍有未處理影片，不等同全頻道完成。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
 | 2025-03-02 | WAtnQxPBO3M | 已初步分析 | [知識](2025-03-02_WAtnQxPBO3M.md) |
+| 2025-12-30 | BL_Oi4yoV8U | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-30_BL_Oi4yoV8U.md) |
+| 2025-12-31 | niwrzKVmKb4 | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=niwrzKVmKb4) |
+| 2026-01-01 | S49ItqmFrno | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-01_S49ItqmFrno.md) |
+| 2026-01-03 | tsWbZxf2Et8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-03_tsWbZxf2Et8.md) |
+| 2026-01-05 | o7hDAwsWqkI | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-05_o7hDAwsWqkI.md) |
+| 2026-01-07 | p3B56LpR8VE | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=p3B56LpR8VE) |
+| 2026-01-09 | jntiyL-glFk | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-09_jntiyL-glFk.md) |
+| 2026-01-11 | 7zvN7qxTn3E | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=7zvN7qxTn3E) |
+| 2026-01-14 | oJfLJLNbUGo | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=oJfLJLNbUGo) |
+| 2026-01-16 | PS2zYXDZesI | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-16_PS2zYXDZesI.md) |
+| 2026-01-18 | ULKd5iem4eM | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-18_ULKd5iem4eM.md) |
 | 2026-01-20 | 6Gwgx3ZVHMk | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-20_6Gwgx3ZVHMk.md) |
 | 2026-01-21 | Xt2e5xtAxx8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-01-21_Xt2e5xtAxx8.md) |
 | 2026-01-23 | PRBdhQuXUcg | 待確認（原字幕含個人資訊，暫緩公開） | [影片](https://www.youtube.com/watch?v=PRBdhQuXUcg) |
@@ -43,6 +56,7 @@
 | 2026-02-05 | PN3YNDYXqIM | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-05_PN3YNDYXqIM.md) |
 | 2026-02-06 | TOUV8cEwJ_4 | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-06_TOUV8cEwJ_4.md) |
 | 2026-02-09 | mI8k_BLRe9w | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=mI8k_BLRe9w) |
+| 2026-02-12 | wNlZujj3hL4 | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=wNlZujj3hL4) |
 | 2026-02-13 | VxSLzF_pPqI | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-13_VxSLzF_pPqI.md) |
 | 2026-02-15 | Sp9IftDCsd0 | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-15_Sp9IftDCsd0.md) |
 | 2026-02-17 | rsZ6q3HWcdc | 已初步分析（官方字幕 API 匯出） | [知識](2026-02-17_rsZ6q3HWcdc.md) |
@@ -58,24 +72,33 @@
 | 2026-03-10 | FWJ59j_QvEk | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-10_FWJ59j_QvEk.md) |
 | 2026-03-12 | AF3ZVMPIuHw | 略過：背景歌曲，無遊戲解說／視覺攻略未分析 | [影片](https://www.youtube.com/watch?v=AF3ZVMPIuHw) |
 | 2026-03-13 | U_XznfJP0Ak | 略過：背景歌曲，無遊戲解說／視覺攻略未分析 | [影片](https://www.youtube.com/watch?v=U_XznfJP0Ak) |
+| 2026-03-16 | KTgcUeEwGBQ | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=KTgcUeEwGBQ) |
+| 2026-03-17 | AM64XBoQR50 | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=AM64XBoQR50) |
+| 2026-03-20 | WEBKVuD_OvM | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=WEBKVuD_OvM) |
 | 2026-03-21 | eghvLbRCIJ4 | 已初步分析 | [知識](2026-03-21_eghvLbRCIJ4.md) |
 | 2026-03-22 | ccyheUQ6oRc | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-22_ccyheUQ6oRc.md) |
 | 2026-03-25 | 6EHwF_xovsA | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-25_6EHwF_xovsA.md) |
 | 2026-03-26 | NISJJn-u5qM | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=NISJJn-u5qM) |
 | 2026-03-28 | r66WBdJfgkM | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-28_r66WBdJfgkM.md) |
 | 2026-03-29 | GgV17SUfefw | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-29_GgV17SUfefw.md) |
+| 2026-03-30 | 2ZUDsjLHm6o | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=2ZUDsjLHm6o) |
 | 2026-03-31 | HevIi9buAsM | 已初步分析（官方字幕 API 匯出） | [知識](2026-03-31_HevIi9buAsM.md) |
 | 2026-04-01 | -NprLCP2vYA | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-01_-NprLCP2vYA.md) |
 | 2026-04-04 | 34srvFTFihc | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-04_34srvFTFihc.md) |
+| 2026-04-06 | 5ev3Pdvw_qU | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=5ev3Pdvw_qU) |
+| 2026-04-09 | 3pEvHQddBK4 | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=3pEvHQddBK4) |
 | 2026-04-10 | u7jFivf625c | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=u7jFivf625c) |
 | 2026-04-12 | 759yo_hPq9Y | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-12_759yo_hPq9Y.md) |
 | 2026-04-13 | cBjhBHPiiWU | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-13_cBjhBHPiiWU.md) |
 | 2026-04-15 | xsm-p7CbW0o | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-15_xsm-p7CbW0o.md) |
+| 2026-04-17 | 4rcZXhVKf2g | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=4rcZXhVKf2g) |
 | 2026-04-18 | C_kOTsV1gT8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-18_C_kOTsV1gT8.md) |
 | 2026-04-18 | YFG0crsZvu8 | 略過：字幕與 C_kOTsV1gT8 完全相同（SHA-256 f3ca0d22cfc498218fd0e4827098ee3a9df7a46e67f7f79ce8822c425272f6c5），不重複分析 | [影片](https://www.youtube.com/watch?v=YFG0crsZvu8)；[相同字幕知識](2026-04-18_C_kOTsV1gT8.md) |
 | 2026-04-20 | K0-VMN1PODg | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=K0-VMN1PODg) |
+| 2026-04-22 | 9-kiqurOJQ8 | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=9-kiqurOJQ8) |
 | 2026-04-24 | Z6swhQHhWM8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-24_Z6swhQHhWM8.md) |
 | 2026-04-26 | q_2oNgcWK5w | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-26_q_2oNgcWK5w.md) |
+| 2026-04-27 | GAPypU5fNA0 | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=GAPypU5fNA0) |
 | 2026-04-29 | 8K3ovUSe7CI | 已初步分析（官方字幕 API 匯出） | [知識](2026-04-29_8K3ovUSe7CI.md) |
 | 2026-05-01 | dIFmiKNgFAA | 已初步分析（手動字幕 SRT） | [知識](2026-05-01_dIFmiKNgFAA.md) |
 | 2026-05-05 | 3SITxoFKoB4 | 已初步分析（手動字幕 SRT） | [知識](2026-05-05_3SITxoFKoB4.md) |
@@ -100,10 +123,12 @@
 | 2026-06-05 | Vhpzp-mQpo8 | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-05_Vhpzp-mQpo8.md) |
 | 2026-06-06 | LyoHpP93e_o | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=LyoHpP93e_o) |
 | 2026-06-09 | qR6TJ0vkazY | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-09_qR6TJ0vkazY.md) |
+| 2026-06-12 | 6hJECl1Y0AA | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=6hJECl1Y0AA) |
 | 2026-06-13 | 97Lay2Ytr4k | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-13_97Lay2Ytr4k.md) |
 | 2026-06-16 | fHi2foeEjLs | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-16_fHi2foeEjLs.md) |
 | 2026-06-17 | LShW1o91Fss | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-17_LShW1o91Fss.md) |
 | 2026-06-17 | X5zorpdD8GA | 略過：與 LShW1o91Fss 為不同ID、不同原文SHA-256但同一EP.605、完整解說內容實質重複（此份SHA-256 aa177580de9bcff7ad36e75f51d253672fa06a7e15d2149b35c6cbf296b52970），不重複保存或計入有效影片 | [影片](https://www.youtube.com/watch?v=X5zorpdD8GA)；[既有知識](2026-06-17_LShW1o91Fss.md) |
+| 2026-06-19 | vtIr82ly_rw | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=vtIr82ly_rw) |
 | 2026-06-20 | TxVhgcYXZgY | 已初步分析（官方字幕 API 匯出） | [知識](2026-06-20_TxVhgcYXZgY.md) |
 | 2026-06-23 | 6ofIMKNSs8Q | 待確認：含個人聊天／暫不公開 | [影片](https://www.youtube.com/watch?v=6ofIMKNSs8Q) |
 | 2026-06-24 | lRMATSGGa9M | 略過：背景歌曲，無遊戲解說 | [影片](https://www.youtube.com/watch?v=lRMATSGGa9M) |
@@ -147,14 +172,18 @@
 | 2026-08-27 | 8h7JkbTfEwE | 已初步分析（手動字幕 SRT） | [知識](2026-08-27_8h7JkbTfEwE.md) |
 | 2026-08-30 | QvN_s8aJABY | 已初步分析（官方字幕 API 匯出） | [知識](2026-08-30_QvN_s8aJABY.md) |
 | 2026-08-31 | 73DusvZTkbU | 已初步分析（手動字幕 SRT） | [知識](2026-08-31_73DusvZTkbU.md) |
+| 2026-09-01 | 8F1wFcaMUbM | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=8F1wFcaMUbM) |
 | 2026-09-03 | H7KaGewQj7w | 已初步分析（手動字幕 SRT） | [知識](2026-09-03_H7KaGewQj7w.md) |
+| 2026-09-08 | EQ_qu8zt6xc | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=EQ_qu8zt6xc) |
 | 2026-09-10 | u56BMYlf2qo | 略過：背景歌曲，關卡畫面未分析 | [影片](https://www.youtube.com/watch?v=u56BMYlf2qo) |
 | 2026-09-13 | C49qtZRTbmw | 已初步分析（手動字幕 SRT） | [知識](2026-09-13_C49qtZRTbmw.md) |
 | 2026-09-14 | _VMUHpeQs2U | 已初步分析（手動字幕 SRT） | [知識](2026-09-14__VMUHpeQs2U.md) |
+| 2026-09-16 | sD7O2b-0QIs | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=sD7O2b-0QIs) |
 | 2026-09-18 | hstLkF7VDUE | 略過：背景歌曲，關卡畫面未分析 | [影片](https://www.youtube.com/watch?v=hstLkF7VDUE) |
 | 2026-09-20 | uWAO_mZgH40 | 已初步分析（手動字幕 SRT） | [知識](2026-09-20_uWAO_mZgH40.md) |
 | 2026-09-21 | zng1BGbJE3s | 已初步分析（手動字幕 SRT） | [知識](2026-09-21_zng1BGbJE3s.md) |
 | 2026-09-23 | lhLk9vOoyIs | 已初步分析（手動字幕 SRT） | [知識](2026-09-23_lhLk9vOoyIs.md) |
+| 2026-09-26 | kTrshARFylw | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=kTrshARFylw) |
 | 2026-09-27 | mwmhK5QEBgc | 已初步分析（手動字幕 SRT） | [知識](2026-09-27_mwmhK5QEBgc.md) |
 | 2026-09-28 | 8VhLpYS3-mk | 略過：背景歌曲，角色畫面未分析 | [影片](https://www.youtube.com/watch?v=8VhLpYS3-mk) |
 | 2026-09-29 | pu9P3Ig5zGU | 略過：背景歌曲，網站畫面未分析 | [影片](https://www.youtube.com/watch?v=pu9P3Ig5zGU) |
@@ -186,10 +215,12 @@
 | 2026-11-22 | BjFHmfUYoWU | 無字幕 | [影片](https://www.youtube.com/watch?v=BjFHmfUYoWU) |
 | 2026-11-24 | CLGuyStd338 | 已初步分析（手動字幕 SRT） | [知識](2026-11-24_CLGuyStd338.md) |
 | 2026-11-26 | xbczgiHmsKM | 無字幕 | [影片](https://www.youtube.com/watch?v=xbczgiHmsKM) |
+| 2026-11-27 | iiinhlkCueE | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=iiinhlkCueE) |
 | 2026-11-29 | rZda2bD_WjI | 已初步分析（手動字幕 SRT） | [知識](2026-11-29_rZda2bD_WjI.md) |
 | 2026-11-30 | yefwAf_nAq0 | 已初步分析 | [知識](2026-11-30_yefwAf_nAq0.md) |
 | 2026-12-01 | wUn0NHMNx-c | 已初步分析（手動字幕 SBV） | [知識](2026-12-01_wUn0NHMNx-c.md) |
 | 2026-12-05 | yeB1pcmGsio | 已初步分析 | [知識](2026-12-05_yeB1pcmGsio.md) |
+| 2026-12-06 | 1Zp5IouvNI8 | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=1Zp5IouvNI8) |
 | 2026-12-08 | 2nF0WNNV7go | 已初步分析 | [知識](2026-12-08_2nF0WNNV7go.md) |
 | 2026-12-09 | X8rhUSa6N0E | 已初步分析 | [知識](2026-12-09_X8rhUSa6N0E.md) |
 | 2026-12-10 | A7zMO0sXtbA | 已初步分析 | [知識](2026-12-10_A7zMO0sXtbA.md) |

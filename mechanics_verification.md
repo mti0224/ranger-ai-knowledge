@@ -145,3 +145,38 @@ cee3f8 fcmp s8, s0
 - 0xCF4714→0xCF7BF4；0xCF7D50、0xCF7D60取效果量與時間，0xCF7DE4建立效果物件，0xCF7E0C→0xCF7860。0xD2B670初始化旗標+0x44=0；0xD2B9DC/0xD2B9E4為讀寫旗標。0xCF78BC–0xCF78D4取DEBUFF字典（vtable+0x8D0→0xC957E4→UnitNode+0x320），0xCF7AB4／0xCF7B04只寫物件字典，沒有直接更新+0x538。
 - 0xCE10DC→0xCE26AC為角色狀態更新呼叫；0xCE2B5C取得同一DEBUFF字典，0xCE2BD0讀旗標，未套用時0xCE2C4C呼叫0xCFD448。其跳表0x748DF4的type10分派0xCFDBA4，0xCFDBE4對DEBUFF係數取負（0.6→-0.6）；0xCFEBB0取技抗字典（vtable+0xC38→0xC96050→+0x4B8），0xCFF8B0寫入，0xCFF900–0xCFF918合計並寫+0x538；0xCFFB34–0xCFFB3C把已套用旗標設1。0xCF8308的技能傷害計算才讀+0x538。
 - 這是一般新DEBUFF與狀態更新的路徑，並非每個子技能立即變更計算值。前一輪已生效的降抗可以參與傷害。仍須排除同次效果的其他額外同步路徑、特殊攻擊模式；暫不標為全部模式實機證實。
+
+
+## 第四階段：2026-12-23 再驗證（12/17 ARM64）
+
+原始資料：`20261209.zip` SHA-256 同首節；另以 `20261130.zip` 對照已存在的欄位。新版 `arm64-v8a_20261217.zip` → `arm64-v8a/libgame.so` SHA-256 `043500a791ce22872aa143490a06a1f49c88eafa37d5058dd9551b6c7f8a81c3`。下列位址均為新版 ELF VA，以 LLVM AArch64 disassembler 讀取（llvm-objdump 同可重現）；非實機測試。RangerBook 唯讀查核 commit [b77d9ff](https://github.com/mti0224/rangerbook/commit/b77d9fff722ac812f6f180384d0d46924e7354ac)，現行 rangers.json blob f4fe388b0efb44cb94c497cebade49d26d3cd7cd；原始欄位優先。不能將11/30及12/09資料當成一至七月的歷史快照。
+
+### DMG_SKILL 才能：普通單擊與持續傷害共用增傷
+
+- 原始 `ability.json`：ab_tlt_1344_a DMG_SKILL、ADD、7、持續-1、機率1；ab_tlt_1418_a 同類型、3、持續-1、機率1；兩者父能力皆 TLT_NO_CONDITION。sk1344_jr_a DMG/ATTACK/MUL 28；_b DOT/ATTACK/MUL 5、subFactor=5。sk1418_moon_b DOT/ATTACK/MUL 8、subFactor=6；_c BUBBLE factor≈0.9、subFactor=6、buffFactor=12，泡泡與DOT是不同效果。
+- DMG_SKILL 字串解析 0xD25E80–0xD25E94 返回25；0xD1C978 設定能力類型25。共用傷害函式 0xCF84D0：0xCF8568 呼叫基礎倍率計算，0xCF858C 呼叫 0xD20C20；後者在 0xD20C80 查詢類型25，0xD20CB0–0xD20CEC 讀取與 ATTACK 基準相同的兩項 UnitData 攻擊欄位（vtable+320、+2480）、加總並乘才能係數，原生文字 `TLT:SKILL_DMG = %.0f`。0xCF85A8 將該增傷與原基礎傷害相加，之後處理抗性等。
+- DMG enum1 與 DOT enum2 皆通過 0xCF3250–0xCF328C 的兩個 bitmask 條件，在 0xCF329C 呼叫共用函式 0xCF84D0、0xCF32A4 將結果存 x22。跳表0x748D9A（基準0xCF3344）分派 DMG→0xCF39FC，0xCF5348 傳 x22 至傷害呼叫；DOT→0xCF3A40，0xCF4D50 傳 x22 至0xCF6BF8，該函式保存並轉交傷害量建立持續傷害。支持普通兩種效果均得到加成，而非僅 DOT。
+- 因此在相同攻擊基準、滿才能有效、忽略抗性、命中、屬性與其他修正，且DOT完整5跳的名目算例，深不可測的瘋狂 傑克 u1344h-jr 為 (2800+700)+(500+700)×5=9500%，原影片8800%少計單擊700個百分點。自行車選手饅頭人系列普通 DOT 名目800→1100%每跳（+37.5%），6跳6600%；並非泡泡本身傷害。未驗證實際跳數、戰鬥增攻是否同步計入所有基準、各特殊分支、實機結果及影片當日版本。
+
+### HP 基準傷害：UnitData 最大HP
+
+- 絕對的大哥 梅宮 一 u1604h-uh，sk1604_uh_b 為 DMG/HP/MUL factor=10，兩份 JSON 一致。新版解析 HP 字串 0xD38668–0xD38678 → 0xD388DC（enum2）；MUL 0xD3875C–0xD38774（enum3）。0xCF8568→0xCF6A70 讀取技能 factorType、applyType、factor；enum2 路徑 0xCF6B20–0xCF6B40 讀攻方 UnitData vtable+304（與血紗在0xCEC988–0xCEC994使用同一最大HP getter），0xCF6BF4→0xCF7F54，MUL 分支 0xCF8060–0xCF8064 相乘。因此普通原始傷害基準是 UnitData 最大HP×10，不是當前剩餘HP，亦非攻擊力×10。尚未追完暫時性增體效果是否改寫該 UnitData getter 的返回值；不能直接宣稱增體必定有效或無效。
+
+### 礦物小偷／再生產
+
+- 11/30、12/09 `game_factor.json` 均有 UNIT_PRODUCTION_SPEED_MIN_LIMIT=1.3。新版原生字串 0x720382，解析分支0xEAC608–0xEAC614→0xEAF31C，故該參數存在於新版程式（尚未完成執行時下限 clamp 的追蹤，不能標所有模式實測）。
+- `ability.json` ab234_minthief：MIN_THIEF，INSTANT、activeProbability=0.5、buffFactor=500、subBuffFactor=1；官方繁中 `lang_unit.json` ab234_minthief_desc 明確說明限定PvP及公會戰，同陣營相同類型能力間隔1秒、奪取量受己方礦物上限與敵方剩餘礦量限制。這是原始資料及官方文字確認，非執行鏈閉環。若單角持續以1.3秒出動且每次均具判定資格、獨立抽樣，平均每2.6秒成功一次；同陣營其他角色共享冷卻及礦物條件會使此算例失效。
+
+### 杉下京太郎：角色及普攻基礎間隔
+
+- 12/09 unit.json 的 `u1610h-sk` 正式「狂暴的瘋狗 杉下京太郎」水力量、初始體力203200、站位120、attackDelay=105、abilityCode2=ab213_lastatk，持有 sk1610_sk/hsk1610_sk，與影片相符；`u1610u-sk` 體203600但無最後攻擊；`g126-guardian` 至 guardian4 是同名 GUARDIAN，站位380、attackDelay65、無 talentGroup，不是影片的P寵。原逐片筆記錯誤對應守護者已訂正。影片總攻2.7萬的口徑仍待核。
+- 新版 0xCD05EC–0xCD060C 呼叫 UnitData vtable+368（attackDelay），浮點除30後寫入 UnitNode+728；0xCE3760–0xCE376C 另與動畫下限比較。105÷30=3.5秒是基礎普攻間隔。ab_tlt_1610 TLT_ATTACK_COUNT=3、子能力HEAL=0.5、機率0.3，故僅無其他中斷及獨立抽樣算例平均35秒；實際攻速、治療基準尚待核。
+
+### 日比野卡夫卡恐怖效果
+
+- 兩份原始 skill.json：hsk1617_ka_a FEAR factor=1、subFactor=4、buffFactor=50；usk1617_ka_a 對應7秒。官方繁中 hsk1617_ka_desc、usk1617_ka_desc 分別為4／7秒。
+- 新版 FEAR 字串解析 0xD39CE4–0xD39CF4→0xD3A0F8 返回39；效果跳表分派至0xCF3E38。0xCF3E40–0xCF3E60讀 factor 並抽樣比較；成功 0xCF3E6C 呼叫0xCF0F3C 取得 subFactor 對應數值（FIXED），0xCF57C8→0xCDED10 對目標檢查多個條件與既有類型39狀態，0xCDEE6C→0xCDEED8 處理效果。支持 factor 是額外效果機率且 subFactor 是傳入時長，而非命中率；並非任何目標必定恐怖。buffFactor=50 未在這段呼叫中直接傳作速度，逃跑速度、碰撞及控場暫停仍待驗證。
+
+### 後續優先項
+
+緣城蒼吏同次禁言是否先於才能條件、朱雀特殊同步分支、技能重置候選順序/唯一性、屬強屬命裝備完整公式、血紗/HP暫時增益、恐怖移動及再生產 clamp、12月17日後新角色技能（本輪原始JSON截至12/09）、Spec+條件和歷史版數值。未對全部168部影片、38份簡報逐份完成原生查核。

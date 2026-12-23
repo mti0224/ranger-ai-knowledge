@@ -18,3 +18,9 @@
 ## 來源及限制
 
 完整 SRT cue 如上。名稱與有標示的數值核對 [RangerBook 2026/05/29 歷史快照](https://github.com/mti0224/rangerbook/blob/48c665aab7108589062c1bf737902a25b2e92220/res/Rangers_data.json)、[現行結構化資料](https://github.com/mti0224/rangerbook/blob/main/res/v2/rangers.json)；非影片當日的快照不保證當時完全相同。未核實數據、裝備簡稱和實戰推論不作確定事實。
+
+## 2026-12-23 第四階段校對
+
+11/30及12/09原始 ab234_minthief 50%、500礦、1秒；官方文字確認 PvP／公會戰限定、同陣營共享1秒間隔及己方上限／敵方剩餘限制。執行鏈未完全追蹤。
+
+證據、位址與限制：[原生機制查核](../mechanics_verification.md#第四階段2026-12-23-再驗證1217-arm64)。

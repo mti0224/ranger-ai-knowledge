@@ -38,6 +38,8 @@
 
 2026-12-24 API 續傳 ZIP：5筆（5份字幕、0筆無字幕），新增5部有效知識。累計187部有效、13部略過、30部無字幕、30部待確認、0筆下載失敗（只計本索引）。原文與 manifest 的 SHA-256、Git blob SHA 及影片 ID 逐份核對，非全頻道完成。
 
+2026-12-24 API 續傳 ZIP：6筆（6份字幕、0筆無字幕），新增4部有效知識，1部待確認未公開，1部略過。累計191部有效、14部略過、30部無字幕、31部待確認、0筆下載失敗（只計本索引）。原文與 manifest 的 SHA-256、Git blob SHA 及影片 ID 逐份核對，非全頻道完成。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
@@ -56,6 +58,12 @@
 | 2025-09-20 | Mc65Fo-seoo | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-20_Mc65Fo-seoo.md) |
 | 2025-09-21 | 5EtJSQ8QN2k | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-21_5EtJSQ8QN2k.md) |
 | 2025-09-25 | OAppirKrPAg | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-25_OAppirKrPAg.md) |
+| 2025-10-22 | uemPu897eVQ | 已初步分析（官方字幕 API 匯出） | [知識](2025-10-22_uemPu897eVQ.md) |
+| 2025-10-23 | efnlq7BwDF8 | 待確認（原字幕含個人資訊，暫緩公開） | [影片](https://www.youtube.com/watch?v=efnlq7BwDF8) |
+| 2025-10-26 | fNem_zKiu08 | 已初步分析（官方字幕 API 匯出） | [知識](2025-10-26_fNem_zKiu08.md) |
+| 2025-10-28 | Ysm1BwPIxx4 | 已初步分析（官方字幕 API 匯出） | [知識](2025-10-28_Ysm1BwPIxx4.md) |
+| 2025-10-30 | n_iaEa5hLGo | 已初步分析（官方字幕 API 匯出） | [知識](2025-10-30_n_iaEa5hLGo.md) |
+| 2025-10-31 | IMG8OLq-_qg | 略過：非 LINE Rangers 遊戲知識（YouTube 平台規範討論） | [影片](https://www.youtube.com/watch?v=IMG8OLq-_qg) |
 | 2025-11-01 | P-Uv706M9PU | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-01_P-Uv706M9PU.md) |
 | 2025-11-02 | YTDDfgSX2zk | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-02_YTDDfgSX2zk.md) |
 | 2025-11-04 | CGbnYC9FiaY | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-04_CGbnYC9FiaY.md) |

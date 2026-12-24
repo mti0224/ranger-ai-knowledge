@@ -34,6 +34,8 @@
 
 2026-12-24 API 續傳 ZIP：5筆（5份字幕、0筆無字幕），新增4部有效知識，1部待確認未公開。累計177部有效、13部略過、30部無字幕、30部待確認、0筆下載失敗（只計本索引）。原文與 manifest 的 SHA-256、Git blob SHA 及影片 ID 逐份核對，非全頻道完成。
 
+2026-12-24 API 續傳 ZIP：5筆（5份字幕、0筆無字幕），新增5部有效知識。累計182部有效、13部略過、30部無字幕、30部待確認、0筆下載失敗（只計本索引）。原文與 manifest 的 SHA-256、Git blob SHA 及影片 ID 逐份核對，非全頻道完成。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
@@ -52,7 +54,11 @@
 | 2025-09-20 | Mc65Fo-seoo | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-20_Mc65Fo-seoo.md) |
 | 2025-09-21 | 5EtJSQ8QN2k | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-21_5EtJSQ8QN2k.md) |
 | 2025-09-25 | OAppirKrPAg | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-25_OAppirKrPAg.md) |
+| 2025-11-09 | iq-nEX_fN_U | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-09_iq-nEX_fN_U.md) |
+| 2025-11-11 | iaoteh_9HSs | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-11_iaoteh_9HSs.md) |
+| 2025-11-13 | ZID39qGlRlo | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-13_ZID39qGlRlo.md) |
 | 2025-11-14 | qzVXGVhEsk4 | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=qzVXGVhEsk4) |
+| 2025-11-16 | hf-ObnbES8k | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-16_hf-ObnbES8k.md) |
 | 2025-11-19 | m-2ishnQvEw | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-19_m-2ishnQvEw.md) |
 | 2025-11-21 | 8c0JJgq60O8 | 已初步分析（官方字幕 API 匯出） | [知識](2025-11-21_8c0JJgq60O8.md) |
 | 2025-11-22 | ZNwsEzBoC_A | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=ZNwsEzBoC_A) |
@@ -69,6 +75,7 @@
 | 2025-12-09 | yH6eg7ZiW8Y | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-09_yH6eg7ZiW8Y.md) |
 | 2025-12-11 | U1WUdPo-C3M | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-11_U1WUdPo-C3M.md) |
 | 2025-12-12 | izh4sloi9y0 | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-12_izh4sloi9y0.md) |
+| 2025-12-14 | NQsQMmhWVZs | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-14_NQsQMmhWVZs.md) |
 | 2025-12-16 | SAxrE5n_EaM | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=SAxrE5n_EaM) |
 | 2025-12-17 | 0ODjDfGMs9A | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-17_0ODjDfGMs9A.md) |
 | 2025-12-18 | VRT2gDZU8VE | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-18_VRT2gDZU8VE.md) |

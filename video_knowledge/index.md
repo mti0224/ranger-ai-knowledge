@@ -32,6 +32,8 @@
 
 2026-12-24 API 續傳 ZIP：10筆（5份字幕、5筆無字幕），新增5部有效知識，EP.522 由配額不足待重試改為已初步分析。累計173部有效、13部略過、30部無字幕、29部待確認、0筆下載失敗（只計本索引）。原文與 manifest 的 SHA-256、Git blob SHA 及影片 ID 逐份核對，非全頻道完成。
 
+2026-12-24 API 續傳 ZIP：5筆（5份字幕、0筆無字幕），新增4部有效知識，1部待確認未公開。累計177部有效、13部略過、30部無字幕、30部待確認、0筆下載失敗（只計本索引）。原文與 manifest 的 SHA-256、Git blob SHA 及影片 ID 逐份核對，非全頻道完成。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
@@ -68,7 +70,12 @@
 | 2025-12-11 | U1WUdPo-C3M | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-11_U1WUdPo-C3M.md) |
 | 2025-12-12 | izh4sloi9y0 | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-12_izh4sloi9y0.md) |
 | 2025-12-16 | SAxrE5n_EaM | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=SAxrE5n_EaM) |
+| 2025-12-17 | 0ODjDfGMs9A | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-17_0ODjDfGMs9A.md) |
+| 2025-12-18 | VRT2gDZU8VE | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-18_VRT2gDZU8VE.md) |
+| 2025-12-19 | bIjyahiXNpc | 待確認（原字幕含個人資訊，暫緩公開） | [影片](https://www.youtube.com/watch?v=bIjyahiXNpc) |
 | 2025-12-20 | IpwMDUFZ4J0 | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=IpwMDUFZ4J0) |
+| 2025-12-21 | FE72m0_kxo4 | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-21_FE72m0_kxo4.md) |
+| 2025-12-24 | UKnx-2ymnLo | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-24_UKnx-2ymnLo.md) |
 | 2025-12-25 | WAaxI-6UNRo | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=WAaxI-6UNRo) |
 | 2025-12-27 | mZaKQrhp1v0 | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-27_mZaKQrhp1v0.md) |
 | 2025-12-28 | oqgRcaodpjE | 已初步分析（官方字幕 API 匯出） | [知識](2025-12-28_oqgRcaodpjE.md) |

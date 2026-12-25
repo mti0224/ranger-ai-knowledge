@@ -46,16 +46,30 @@
 
 2026-12-25 字幕匯出 ZIP：7筆，新增6部有效影片、1部待確認。累計207部有效、14部略過、30筆無字幕、32筆待確認（僅本索引）。原文 SHA-256 及 Git blob SHA 已比對，標題及 UTC 取自匯出清單，AWS 未授權，未另以 YouTube video_info 查核。
 
+2026-12-25 字幕匯出 ZIP：12筆，新增6部有效影片、5筆無字幕、1部略過。累計213部有效、15部略過、35筆無字幕、32筆待確認（僅本索引）。原文 SHA-256 及 Git blob SHA 已比對，標題及 UTC 取自匯出清單，AWS 未授權，未另以 YouTube video_info 查核。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
 | 2025-03-02 | WAtnQxPBO3M | 已初步分析 | [知識](2025-03-02_WAtnQxPBO3M.md) |
+| 2025-07-30 | Ox8RWWYmbZ8 | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=Ox8RWWYmbZ8) |
+| 2025-08-06 | 8-D07c4jIn8 | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=8-D07c4jIn8) |
+| 2025-08-10 | 8WFOM39IRoU | 已初步分析（字幕匯出） | [知識](2025-08-10_8WFOM39IRoU.md) |
+| 2025-08-12 | g2ucjFHjBeY | 已初步分析（字幕匯出） | [知識](2025-08-12_g2ucjFHjBeY.md) |
 | 2025-08-16 | mSUjO2IkV3k | 已初步分析（官方字幕 API 匯出） | [知識](2025-08-16_mSUjO2IkV3k.md) |
+| 2025-08-17 | hwleVSKZAR8 | 已初步分析（字幕匯出） | [知識](2025-08-17_hwleVSKZAR8.md) |
 | 2025-08-18 | _gLJdoF4Sjg | 已初步分析（官方字幕 API 匯出） | [知識](2025-08-18__gLJdoF4Sjg.md) |
 | 2025-08-20 | pw5jHQWz9KI | 已初步分析（官方字幕 API 匯出） | [知識](2025-08-20_pw5jHQWz9KI.md) |
+| 2025-08-21 | GkjeZYKY29Y | 已初步分析（字幕匯出） | [知識](2025-08-21_GkjeZYKY29Y.md) |
+| 2025-08-23 | s4KpvHHBIBU | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=s4KpvHHBIBU) |
+| 2025-08-24 | YMiSEUNYfVY | 已初步分析（字幕匯出） | [知識](2025-08-24_YMiSEUNYfVY.md) |
+| 2025-08-26 | RjFuCCXjb_o | 略過：英文字幕僅音樂與零星語音，無可重用遊戲資訊 | [影片](https://www.youtube.com/watch?v=RjFuCCXjb_o) |
+| 2025-08-27 | hwzOPcBq8mM | 已初步分析（字幕匯出） | [知識](2025-08-27_hwzOPcBq8mM.md) |
 | 2025-08-31 | BL0PNKufjqQ | 已初步分析（官方字幕 API 匯出） | [知識](2025-08-31_BL0PNKufjqQ.md) |
 | 2025-09-01 | tefzLBzVtpI | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-01_tefzLBzVtpI.md) |
+| 2025-09-01 | i1QxEYW7UHA | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=i1QxEYW7UHA) |
 | 2025-09-02 | AtZBg2n_Udg | 已初步分析（官方字幕 API 匯出）；標題／口播角色衝突待確認 | [知識](2025-09-02_AtZBg2n_Udg.md) |
+| 2025-09-04 | 4pir6MJV_Oo | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=4pir6MJV_Oo) |
 | 2025-09-05 | RRPvXDquBJk | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-05_RRPvXDquBJk.md) |
 | 2025-09-08 | MCIkFhkrARw | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-08_MCIkFhkrARw.md) |
 | 2025-09-10 | 4oE46eFf47g | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=4oE46eFf47g) |

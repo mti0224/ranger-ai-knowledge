@@ -44,6 +44,8 @@
 
 2026-12-25 字幕匯出 ZIP：6筆，新增6部有效影片。累計201部有效、14部略過、30筆無字幕、31筆待確認（僅本索引）。原文 SHA-256 及 Git blob SHA 已比對，標題及 UTC 取自匯出清單，AWS 未授權，未另以 YouTube video_info 查核。
 
+2026-12-25 字幕匯出 ZIP：7筆，新增6部有效影片、1部待確認。累計207部有效、14部略過、30筆無字幕、32筆待確認（僅本索引）。原文 SHA-256 及 Git blob SHA 已比對，標題及 UTC 取自匯出清單，AWS 未授權，未另以 YouTube video_info 查核。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
@@ -57,11 +59,18 @@
 | 2025-09-05 | RRPvXDquBJk | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-05_RRPvXDquBJk.md) |
 | 2025-09-08 | MCIkFhkrARw | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-08_MCIkFhkrARw.md) |
 | 2025-09-10 | 4oE46eFf47g | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=4oE46eFf47g) |
+| 2025-09-11 | VPdfKqlqv2Q | 待確認（原字幕含個人資訊，暫緩公開） | [影片](https://www.youtube.com/watch?v=VPdfKqlqv2Q) |
 | 2025-09-14 | QvDcb-ifTws | 待確認（未下載；短片或直播狀態） | [影片](https://www.youtube.com/watch?v=QvDcb-ifTws) |
 | 2025-09-15 | 70hGIuyaqpI | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-15_70hGIuyaqpI.md) |
+| 2025-09-18 | Eg9kk5QaW10 | 已初步分析（字幕匯出） | [知識](2025-09-18_Eg9kk5QaW10.md) |
+| 2025-09-19 | tqzGgnLTRlA | 已初步分析（字幕匯出） | [知識](2025-09-19_tqzGgnLTRlA.md) |
 | 2025-09-20 | Mc65Fo-seoo | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-20_Mc65Fo-seoo.md) |
 | 2025-09-21 | 5EtJSQ8QN2k | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-21_5EtJSQ8QN2k.md) |
 | 2025-09-25 | OAppirKrPAg | 已初步分析（官方字幕 API 匯出） | [知識](2025-09-25_OAppirKrPAg.md) |
+| 2025-09-26 | SnLlczdfQd8 | 已初步分析（字幕匯出） | [知識](2025-09-26_SnLlczdfQd8.md) |
+| 2025-09-27 | UbsJJz3mV6Y | 已初步分析（字幕匯出） | [知識](2025-09-27_UbsJJz3mV6Y.md) |
+| 2025-09-29 | LvgzsB7tiH8 | 已初步分析（字幕匯出） | [知識](2025-09-29_LvgzsB7tiH8.md) |
+| 2025-09-30 | t03Ts_M4dzU | 已初步分析（字幕匯出） | [知識](2025-09-30_t03Ts_M4dzU.md) |
 | 2025-10-01 | d9zzHx_cdnw | 已初步分析（字幕匯出） | [知識](2025-10-01_d9zzHx_cdnw.md) |
 | 2025-10-06 | 7U6JXmyoZ1A | 已初步分析（字幕匯出） | [知識](2025-10-06_7U6JXmyoZ1A.md) |
 | 2025-10-07 | KqXNcEVQ37w | 已初步分析（字幕匯出） | [知識](2025-10-07_KqXNcEVQ37w.md) |

@@ -48,12 +48,20 @@
 
 2026-12-25 字幕匯出 ZIP：12筆，新增6部有效影片、5筆無字幕、1部略過。累計213部有效、15部略過、35筆無字幕、32筆待確認（僅本索引）。原文 SHA-256 及 Git blob SHA 已比對，標題及 UTC 取自匯出清單，AWS 未授權，未另以 YouTube video_info 查核。
 
+2026-12-25 字幕匯出 ZIP：6筆，新增6部有效影片。累計219部有效、15部略過、35筆無字幕、32筆待確認（僅本索引）。原文 SHA-256 及 Git blob SHA 已比對，標題及 UTC 取自匯出清單，AWS 未授權，未另以 YouTube video_info 查核。
+
 | 日期 | ID | 狀態 | 來源 |
 |---|---|---|---|
 | 2025-03-01 | ZAoQUFHpel4 | 已初步分析 | [知識](2025-03-01_ZAoQUFHpel4.md) |
 | 2025-03-02 | WAtnQxPBO3M | 已初步分析 | [知識](2025-03-02_WAtnQxPBO3M.md) |
 | 2025-07-30 | Ox8RWWYmbZ8 | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=Ox8RWWYmbZ8) |
+| 2025-07-31 | 080VjWaoRzA | 已初步分析（字幕匯出） | [知識](2025-07-31_080VjWaoRzA.md) |
+| 2025-08-01 | kEDZFM-PEjc | 已初步分析（字幕匯出） | [知識](2025-08-01_kEDZFM-PEjc.md) |
+| 2025-08-02 | jn0lAUGuIAE | 已初步分析（字幕匯出） | [知識](2025-08-02_jn0lAUGuIAE.md) |
 | 2025-08-06 | 8-D07c4jIn8 | 無字幕／等待來源 | [影片](https://www.youtube.com/watch?v=8-D07c4jIn8) |
+| 2025-08-06 | 0qLf0qa00uk | 已初步分析（字幕匯出） | [知識](2025-08-06_0qLf0qa00uk.md) |
+| 2025-08-07 | Xu16hPNPwso | 已初步分析（字幕匯出） | [知識](2025-08-07_Xu16hPNPwso.md) |
+| 2025-08-08 | RCGo_zll6fA | 已初步分析（字幕匯出） | [知識](2025-08-08_RCGo_zll6fA.md) |
 | 2025-08-10 | 8WFOM39IRoU | 已初步分析（字幕匯出） | [知識](2025-08-10_8WFOM39IRoU.md) |
 | 2025-08-12 | g2ucjFHjBeY | 已初步分析（字幕匯出） | [知識](2025-08-12_g2ucjFHjBeY.md) |
 | 2025-08-16 | mSUjO2IkV3k | 已初步分析（官方字幕 API 匯出） | [知識](2025-08-16_mSUjO2IkV3k.md) |
